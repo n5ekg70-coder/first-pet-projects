@@ -1,0 +1,20 @@
+#Parsing email addresses from a list by domain, username, and counting the number of emails
+
+text = input("Введите список почты для парсинга:")
+total = 0
+words = text.split()
+
+for word in words:
+    if "@" in word:
+        email = word.strip(",./\';][-=!?")
+        at_index = email.find("@")
+        username = email[:at_index]
+        domain = email[at_index:]
+        total += 1
+
+        print("Email: ", email)
+        print("Имя пользователя: ", username)
+        print("Домен: ", domain)
+        print("---------")
+
+print("Количество Email: ", total)
