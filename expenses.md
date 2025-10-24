@@ -1,8 +1,8 @@
 expense = []
 
 def add_expense():
-    category = input('Введите категорию расходов: ')
-    amount = float(input('Введите сумму: '))
+    category = input("Введите категорию расходов: ")
+    amount = float(input("Введите сумму: "))
     expense.append([category, amount])
 
 def show_expense():
